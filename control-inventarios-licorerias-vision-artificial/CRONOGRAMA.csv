@@ -1,0 +1,13 @@
+﻿id,objetivo,actividad,semana_inicio,semana_fin,fecha_inicio,fecha_fin,resultado_esperado
+A1,OE1,"Selección de las 20 referencias, diseño del protocolo de captura y montaje del escenario controlado",1,1,2027-02-01,2027-02-05,Protocolo de captura y escenario operativo
+A2,OE1,Captura de imágenes de botellas físicas en distintas orientaciones e iluminaciones,2,3,2027-02-08,2027-02-19,≥ 2.000 imágenes propias capturadas
+A3,OE1,"Selección de imágenes en repositorios abiertos, etiquetado y partición 70/15/15",3,4,2027-02-15,2027-02-26,≥ 3.000 imágenes etiquetadas y particionadas
+A4,OE2,Entrenamiento del modelo base con aprendizaje supervisado y aumento de datos,5,6,2027-03-01,2027-03-12,"Modelo base entrenado (mAP@0,5 ≥ 0,70 en validación)"
+A5,OE2,Ajuste de hiperparámetros y selección del modelo final,7,8,2027-03-15,2027-03-26,"Modelo final seleccionado (mAP@0,5 ≥ 0,85, meta de diseño)"
+A6,OE3,"Programación del cálculo de métricas (precisión, exhaustividad, F1, mAP, FP, FN y latencia)",8,9,2027-03-22,2027-04-02,Script de métricas verificado
+A7,OE3,Evaluación sobre el conjunto de prueba y análisis de errores con matriz de confusión,9,10,2027-03-29,2027-04-09,Informe de rendimiento del modelo
+A8,OE4,Diseño del esquema relacional y del módulo de captura en tiempo real,9,10,2027-03-29,2027-04-09,Esquema relacional y módulo de captura operativos
+A9,OE4,"Integración de detección, decodificación y base de datos, con pruebas de integración",11,12,2027-04-12,2027-04-23,"Prototipo funcional (latencia media ≤ 2 s, meta de diseño)"
+A10,OE5,Ejecución de las pruebas experimentales controladas (1.200 pasadas) con ambos métodos,12,14,2027-04-19,2027-05-07,Registro completo de 1.200 pasadas por método
+A11,OE5,"Análisis estadístico (prueba de McNemar, IC 95 %) y comparación con la lectura tradicional",14,15,2027-05-03,2027-05-14,Informe comparativo de exactitud
+A12,CIE,"Redacción del informe final, publicación del repositorio y preparación de la sustentación",15,16,2027-05-10,2027-05-21,"Documento final, repositorio v1.0 y sustentación"
